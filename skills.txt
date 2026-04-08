@@ -1,0 +1,5 @@
+Data Analyst: Python, SQL, Excel
+Backend Developer: Python, Django, API
+Data Scientist: Python, Machine Learning, SQL
+Business Analyst: Excel, Power BI, Excel
+Frontend Developer: HTML, CSS, JavaScript
